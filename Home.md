@@ -113,7 +113,9 @@ Step 2: Deploy and get successful
 **6. Video Creation**
 
 
+Step 1: Drive link
 
+https://drive.google.com/drive/folders/1HkpbMBn7wHkhoW0h4CcjyCNYXC3iV1lI?usp=drive_link
 
 
 
@@ -207,10 +209,9 @@ Topic: Grafana in DevOps
 
 **6. Case studies of successful devops**
 
+Step 1: Drive link
 
-/home/osboxes/Downloads/Devops_PPT-.pptx
-
-
+https://drive.google.com/drive/folders/1HkpbMBn7wHkhoW0h4CcjyCNYXC3iV1lI?usp=drive_link
 
 
 **7. Linkdin **
