@@ -1,6 +1,7 @@
 Welcome to the Pavadharani DevOps-Assignments-73772114176- wiki!
 
 **ASSIGNMENT 1**
+
 1.Virtualization:
 
 Step 1: Download and Install Virtual Box 
@@ -206,6 +207,8 @@ Topic: Grafana in DevOps
 
 **6. Case studies of successful devops**
 
+
+/home/osboxes/Downloads/Devops_PPT-.pptx
 
 
 
